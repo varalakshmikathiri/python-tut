@@ -1,0 +1,16 @@
+v=[]
+print(type(v))
+v=[1,22,34,27,5,"vara"]
+print(v)
+v=[1,22,34,27,5,"vara"]
+print(v.index("vara"))
+v=[1,22,34,27,5,"vara"]
+v.append("lakshmi")
+print(v)
+v.extend([22,3,4,56,7])
+print(v)
+v.pop(1)
+print(v)
+print(v.count(5))
+v.remove("vara")
+print(v)

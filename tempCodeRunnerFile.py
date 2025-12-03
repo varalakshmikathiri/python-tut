@@ -1,0 +1,16 @@
+a=1
+b=-2
+print(type(a),type(b))
+a=True
+b=False
+print(type(a),type(b))
+print(True==1)
+print(False==0)
+c=4.44
+print(type(c))
+v=4+5j
+print(type(v))
+a=1
+print(float(a))
+b=2.4
+print(int(b))
